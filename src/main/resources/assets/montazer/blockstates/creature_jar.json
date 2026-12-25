@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "montazer:block/creature_jar"
+    }
+  }
+}

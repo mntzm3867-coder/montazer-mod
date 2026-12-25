@@ -1,9 +1,8 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "montazer",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "منتظر",
 	"authors": [
 		"Me!"
 	],
@@ -11,27 +10,28 @@
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
-	"license": "CC0-1.0",
-	"icon": "assets/modid/icon.png",
+	"license": "MIT",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+			"com.example.montazer.Hud",
+			"com.example.montazer.MyCar",
+			"com.example.montazer.CreatureJar",
+			"com.example.montazer.MagicWand",
+			"com.example.montazer.SpawnEgg"
 		],
 		"client": [
-			"com.example.client.ExampleModClient"
+			"com.example.montazer.client.HudClient",
+			"com.example.montazer.client.MyCarClient",
+			"com.example.montazer.client.CreatureJarClient",
+			"com.example.montazer.client.MagicWandClient",
+			"com.example.montazer.client.SpawnEggClient"
 		]
 	},
-	"mixins": [
-		"modid.mixins.json",
-		{
-			"config": "modid.client.mixins.json",
-			"environment": "client"
-		}
-	],
+	"mixins": [],
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.4.1",
+		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*"
 	}
